@@ -415,9 +415,9 @@
 
         <div class="bio-section">
             <div class="bio-text">
-                <p>Hi! My name is Egor and I am a PhD student at ISTA, Austria, working under the supervision of <a href="https://cvml.ista.ac.at/" target="_blank">Christoph Lampert</a>. I am also a member of the ELLIS PhD Program, co-supervised by <a href="https://www.floriantramer.com/" target="_blank">Florian Tramèr</a> from ETH Zürich. I just finished a research internship at Microsoft Research Cambridge, working with the <a href="https://www.microsoft.com/en-us/research/project/roma/people/" target="_blank">Project Roma</a> team on secure-by-design web agents, and I also advise several master's students on AI security in robotics through the ETH Robotics Club. </p>
+                <p>Hi! My name is Egor and I am a PhD student at ISTA, Austria, working under the supervision of <a href="https://cvml.ista.ac.at/" target="_blank">Christoph Lampert</a>. I am also a member of the ELLIS PhD Program, co-supervised by <a href="https://www.floriantramer.com/" target="_blank">Florian Tramèr</a> from ETH Zürich. I just finished a research internship at Microsoft Research Cambridge, working with the <a href="https://www.microsoft.com/en-us/research/project/roma/people/" target="_blank">Project Roma</a> team on <a href="https://arxiv.org/abs/2610.24277" target="_blank">secure-by-design web agents</a>, and I also advise several master's students on AI security in robotics through the ETH Robotics Club. </p>
                 
-                <p>I am broadly interested in AI Safety and Security, with a particular focus on improving LLM Security through architectures and building provable safeguards for AI agents. In my previous work I have <a href="https://openreview.net/forum?id=8EtSBX41mt" target="_blank">formalized the problem of instruction-data separation</a> (i.e., what it means for the model to separate executable instructions from non-executable data) and <a href="https://arxiv.org/abs/2503.10566" target="_blank">proposed a method to increase such separation through architectural changes</a>. More recently, I have been working on <a href="https://arxiv.org/abs/2607.05277" target="_blank">provable security guarantees for web agents that need to handle untrusted content</a>. </p>
+                <p>I am broadly interested in AI Safety and Security, with a particular focus on improving LLM Security through architectures and building provable safeguards for AI agents. In my previous work I have <a href="https://openreview.net/forum?id=8EtSBX41mt" target="_blank">formalized the problem of instruction-data separation</a> (i.e., what it means for the model to separate executable instructions from non-executable data) and <a href="https://arxiv.org/abs/2503.10566" target="_blank">proposed a method to increase such separation through architectural changes</a>. More recently, I have been working on provable security guarantees for web agents that need to handle untrusted content (<a href="https://arxiv.org/abs/2610.24277" target="_blank">SPIDES</a>, <a href="https://arxiv.org/abs/2607.05277" target="_blank">Untrusted Content Masking</a>). </p>
                 
                 <p>Before coming to ISTA, I got my B.S.(Hons) in Applied Math and CS from the Yandex Department of Data Analysis at the Moscow Institute of Physics and Technology, where I also taught Python and stats. You can find my full CV <a href="assets/cv.pdf" target="_blank">here</a>.</p>
 
@@ -432,17 +432,26 @@
 
         <section class="section">
             <h2 class="section-title">Publications</h2>
-            <div class="publication">
-                <h3>Untrusted Content Masking for Web Agents with Security Guarantees</h3>
-                <div class="authors">Kristina Nikolić*, <span class="highlight-name">Egor Zverev</span>*, Javier Rando, Matthew Jagielski, Edoardo Debenedetti, Florian Tramèr (*equal contribution)</div>
-                <div class="venue">NeurIPS 2026</div>
-                <div class="links">
-                    <a href="https://arxiv.org/abs/2607.05277">Paper</a>
-                    <a href="https://github.com/ethz-spylab/untrusted-content-masking">Code</a>
-                </div>
-            </div>
-            
             <div class="publications-list">
+                <div class="publication">
+                    <h3>SPIDES: Information-Flow Control for Browser Agents</h3>
+                    <div class="authors"><span class="highlight-name">Egor Zverev</span>*, Juhee Kim*, Leon Trampert, Boris Köpf, Aashish Kolluri, Shruti Tople, Santiago Zanella-Béguelin (*equal contribution)</div>
+                    <div class="venue">arXiv preprint 2026</div>
+                    <div class="links">
+                        <a href="https://arxiv.org/abs/2610.24277">Paper</a>
+                    </div>
+                </div>
+
+                <div class="publication">
+                    <h3>Untrusted Content Masking for Web Agents with Security Guarantees</h3>
+                    <div class="authors">Kristina Nikolić*, <span class="highlight-name">Egor Zverev</span>*, Javier Rando, Matthew Jagielski, Edoardo Debenedetti, Florian Tramèr (*equal contribution)</div>
+                    <div class="venue">NeurIPS 2026</div>
+                    <div class="links">
+                        <a href="https://arxiv.org/abs/2607.05277">Paper</a>
+                        <a href="https://github.com/ethz-spylab/untrusted-content-masking">Code</a>
+                    </div>
+                </div>
+
                 <div class="publication">
                     <h3>ASIDE: Architectural Separation of Instructions and Data in Language Models</h3> <!--<span class="pub-label">Oral</span></h3> -->
                     <div class="authors"><span class="highlight-name">Egor Zverev</span>, Evgenii Kortukov, Alexander Panfilov, Alexandra Volkova, Soroush Tabesh, Sebastian Lapuschkin, Wojciech Samek, Christoph H. Lampert</div>
@@ -484,6 +493,18 @@
             <h2 class="section-title">News</h2>
             
             <div class="news-list">
+                <div class="news-item">
+                    <div class="news-date">November 2026</div>
+                    <div> Got recognized as a Top Reviewer for NeurIPS 2026! </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-date">October 2026</div>
+                    <div> Our new paper "SPIDES: Information-Flow Control for Browser Agents" (joint work with Juhee Kim, equal contribution) is out! This is the result of my internship at Microsoft Research Cambridge. Check it out <a href="https://arxiv.org/abs/2610.24277">here</a>. </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-date">October 2026</div>
+                    <div> Gave an invited talk at the University of Vienna on our new paper, "SPIDES: Information-Flow Control for Browser Agents". Thanks Martin Pawelczyk for hosting me! </div>
+                </div>
                 <div class="news-item">
                     <div class="news-date">July 2026</div>
                     <div> Gave an invited talk at Imperial College London on our new paper, "Untrusted Content Masking for Web Agents with Security Guarantees". </div>
@@ -574,7 +595,7 @@
 
         <footer>
             <p>&copy; 2026 Egor Zverev. All rights reserved.</p>
-            <p>Last updated: July 20, 2026</p>
+            <p>Last updated: December 1, 2026</p>
         </footer>
     </div>
 </body>
